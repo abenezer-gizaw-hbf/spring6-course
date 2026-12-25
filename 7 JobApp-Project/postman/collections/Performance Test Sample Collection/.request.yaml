@@ -1,0 +1,17 @@
+$kind: http-request
+name: ""
+url: http://localhost:8080/updateJob
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+      "postId": 2,
+      "postProfile": "string",
+      "postDesc": "string",
+      "reqExperience": 0,
+      "postTechStack": [
+        "string"
+      ]
+    }
+order: 1000
